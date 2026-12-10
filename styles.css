@@ -122,48 +122,45 @@ svg {
 .brand-logo {
   display: inline-flex;
   align-items: center;
-  gap: 12px;
+  gap: 10px;
   flex-shrink: 0;
 }
 
-.brand-logo__mark {
-  width: 40px;
-  height: 40px;
-  border-radius: 8px;
-  background-color: var(--gold-500);
-  color: var(--purple-950);
-  font-family: var(--font-display);
-  font-weight: 700;
-  font-size: 15px;
-  line-height: 1;
+.brand-logo__bar {
+  width: 4px;
+  height: 32px;
+  border-radius: 1px;
+  background-color: #f8d965;
+  flex-shrink: 0;
+}
+
+.brand-logo__lockup {
   display: inline-flex;
   align-items: center;
-  justify-content: center;
-  letter-spacing: 0.01em;
+  gap: 6px;
 }
 
-.brand-logo__wordmark {
-  display: flex;
-  flex-direction: column;
-  gap: 2px;
-}
-
-.brand-logo__title {
+.brand-logo__eagle {
   font-family: var(--font-display);
   font-weight: 600;
-  font-size: 18px;
+  font-size: 21px;
   line-height: 1;
-  color: var(--neutral-0);
+  color: #f8d965;
+  letter-spacing: -0.01em;
 }
 
-.brand-logo__sub {
-  font-family: var(--font-body);
-  font-weight: 700;
-  font-size: 12px;
+.brand-logo__badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 5px 10px;
+  border-radius: 6px;
+  background-color: #f8d965;
+  color: var(--purple-950);
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 21px;
   line-height: 1;
-  letter-spacing: 0.12em;
-  color: var(--gold-500);
-  text-transform: uppercase;
+  letter-spacing: -0.01em;
 }
 
 .nav-links {
@@ -349,16 +346,25 @@ svg {
 .cover-photo--featured {
   height: 100%;
   min-height: 483px;
+  object-position: center 35%;
   border-right: 1px solid var(--neutral-200);
 }
 
 .cover-photo--card {
   height: 240px;
+  object-position: center 35%;
+  border-bottom: 1px solid var(--neutral-200);
+}
+
+.cover-photo--team {
+  height: 300px;
+  object-position: center 20%;
   border-bottom: 1px solid var(--neutral-200);
 }
 
 .cover-photo--hero-project {
   height: 560px;
+  object-position: center 35%;
   border-radius: var(--radius-xl);
   border: 1px solid var(--neutral-200);
 }
@@ -610,6 +616,15 @@ svg {
   background-color: var(--purple-950);
   color: var(--neutral-0);
   padding: 72px 0 88px;
+  position: relative;
+  overflow: hidden;
+}
+
+.page-header > .container,
+.home-hero > .container,
+.signin-brand > *:not(.au-bookmark-wrap) {
+  position: relative;
+  z-index: 2;
 }
 
 .page-header--compact {
@@ -620,10 +635,68 @@ svg {
   display: flex;
   flex-direction: column;
   gap: 20px;
+  padding-right: 196px;
 }
 
 .page-header__inner--project {
   gap: 24px;
+}
+
+/* Hanging Background Bookmark (Ashland University Logo + Banner) */
+.au-bookmark-wrap {
+  position: absolute;
+  top: 0;
+  right: max(24px, calc((100% - 1200px) / 2));
+  z-index: 1;
+  pointer-events: none;
+  filter: drop-shadow(0 14px 28px rgba(18, 4, 32, 0.35));
+}
+
+.au-bookmark {
+  width: 164px;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.96) 0%, #ffffff 100%);
+  padding: 18px 16px 38px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  border-left: 3px solid var(--gold-500);
+  border-right: 3px solid var(--gold-500);
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 50% calc(100% - 22px), 0 100%);
+}
+
+.page-header--compact .au-bookmark {
+  width: 140px;
+  padding: 12px 12px 28px;
+  gap: 8px;
+}
+
+.au-bookmark__logo {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+.au-bookmark__divider {
+  width: 78%;
+  height: 1px;
+  background-color: var(--neutral-200);
+}
+
+.au-bookmark__banner {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+.home-hero .au-bookmark-wrap {
+  right: 24px;
+  opacity: 0.25;
+}
+
+.signin-brand .au-bookmark-wrap {
+  right: 24px;
+  opacity: 0.2;
 }
 
 .breadcrumb {
@@ -1234,7 +1307,16 @@ a.breadcrumb:hover {
   border-radius: 50%;
   background-color: var(--purple-100);
   border: 1px solid var(--neutral-200);
+  overflow: hidden;
   flex-shrink: 0;
+}
+
+.member-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 20%;
+  display: block;
 }
 
 .member-info {
@@ -1709,6 +1791,9 @@ a.breadcrumb:hover {
 }
 
 .signin-brand {
+  background:
+    linear-gradient(180deg, rgba(70, 14, 101, 0.68) 0%, rgba(40, 8, 60, 0.76) 100%),
+    url("Leaf.jpg") center center / cover no-repeat;
   background-color: var(--purple-950);
   color: var(--neutral-0);
   padding: 72px 64px;
@@ -1716,6 +1801,8 @@ a.breadcrumb:hover {
   flex-direction: column;
   justify-content: center;
   gap: 32px;
+  position: relative;
+  overflow: hidden;
 }
 
 .signin-brand__copy {
@@ -1753,8 +1840,9 @@ a.breadcrumb:hover {
   gap: 12px;
   padding: 14px 16px;
   border-radius: var(--radius-md);
-  background-color: rgba(255, 255, 255, 0.12);
-  border: 1px solid rgba(255, 255, 255, 0.2);
+  background-color: rgba(24, 5, 38, 0.56);
+  backdrop-filter: blur(6px);
+  border: 1px solid rgba(255, 255, 255, 0.22);
   font-size: 15px;
   line-height: 1.4;
   color: var(--neutral-0);
@@ -1943,6 +2031,94 @@ a.breadcrumb:hover {
   background-color: var(--purple-950);
   color: var(--neutral-0);
   padding: 88px 0 96px;
+  position: relative;
+  overflow: hidden;
+}
+
+.home-hero--leaf {
+  background: url("Leaf.jpg") center center / cover no-repeat;
+  min-height: 460px;
+  padding: 88px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.leaf-hero__inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 22px;
+  text-align: center;
+  width: 100%;
+  max-width: 780px;
+}
+
+.leaf-hero__card {
+  width: 100%;
+  background-color: #ffffff;
+  mix-blend-mode: screen;
+  padding: 28px 48px;
+  border-radius: 6px;
+}
+
+.leaf-hero__title {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(34px, 5.4vw, 64px);
+  line-height: 1.08;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #000000;
+}
+
+.leaf-hero__actions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  position: relative;
+  z-index: 2;
+}
+
+.leaf-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 22px;
+  border-radius: 6px;
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 1;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.22);
+  transition: transform var(--transition), background-color var(--transition);
+}
+
+.leaf-btn:hover,
+.leaf-btn:focus-visible {
+  transform: translateY(-1px);
+}
+
+.leaf-btn--purple {
+  background-color: var(--purple-950);
+  color: var(--neutral-0);
+}
+
+.leaf-btn--purple:hover,
+.leaf-btn--purple:focus-visible {
+  background-color: var(--purple-700);
+}
+
+.leaf-btn--white {
+  background-color: var(--neutral-0);
+  color: var(--neutral-900);
+}
+
+.leaf-btn--white:hover,
+.leaf-btn--white:focus-visible {
+  background-color: var(--neutral-50);
 }
 
 .home-hero__grid {
@@ -2104,6 +2280,12 @@ a.breadcrumb:hover {
 /* ==========================================================================
    Responsive Breakpoints
    ========================================================================== */
+@media (min-width: 1560px) {
+  .home-hero .au-bookmark-wrap {
+    opacity: 0.94;
+  }
+}
+
 @media (max-width: 1120px) {
   .site-nav__inner,
   .site-footer__inner {
@@ -2188,6 +2370,35 @@ a.breadcrumb:hover {
 }
 
 @media (max-width: 720px) {
+  .page-header__inner {
+    padding-right: 0;
+  }
+
+  .au-bookmark-wrap {
+    right: 12px;
+    opacity: 0.16;
+  }
+
+  .au-bookmark,
+  .page-header--compact .au-bookmark {
+    width: 112px;
+    padding: 10px 10px 24px;
+    gap: 8px;
+  }
+
+  .brand-logo__bar {
+    height: 26px;
+  }
+
+  .brand-logo__eagle,
+  .brand-logo__badge {
+    font-size: 17px;
+  }
+
+  .brand-logo__badge {
+    padding: 4px 8px;
+  }
+
   .site-nav__inner {
     padding-inline: 20px;
     flex-wrap: wrap;

@@ -14,10 +14,10 @@
   <header class="site-nav">
     <div class="site-nav__inner">
       <a href="index.html" class="brand-logo" aria-label="Eagle Tech Research Home">
-        <span class="brand-logo__mark">ET</span>
-        <span class="brand-logo__wordmark">
-          <span class="brand-logo__title">Eagle Tech Research</span>
-          <span class="brand-logo__sub">Ashland University</span>
+        <span class="brand-logo__bar" aria-hidden="true"></span>
+        <span class="brand-logo__lockup">
+          <span class="brand-logo__eagle">Eagle</span>
+          <span class="brand-logo__badge">Tech Research</span>
         </span>
       </a>
 
@@ -62,26 +62,21 @@
   </header>
 
   <main>
-    <section class="home-hero">
-      <div class="container">
-        <div class="home-hero__grid">
-          <div class="home-hero__copy">
-            <span class="signin-brand__eyebrow">Ashland University · Computer Science</span>
-            <h1 class="page-header__title">Eagle Tech Research</h1>
-            <p class="page-header__desc page-header__desc--lg">
-              Student-driven software, artificial intelligence, and security research at Ashland University. Explore our active projects, meet the researchers, and follow our competition teams.
-            </p>
-            <div class="home-hero__actions">
-              <a href="research.html" class="btn btn--gold">Explore research →</a>
-              <a href="team.html" class="btn btn--outline-light">Meet the team</a>
-            </div>
-          </div>
-
-          <img
-            src="8ed198e0-53f2-41b3-a16f-0b2c95d0e35b.jpg"
-            alt="Eagle Tech Research ICPC 2025 team outside Patterson Hall at Ashland University"
-            class="cover-photo cover-photo--hero-home"
-          >
+    <section class="home-hero home-hero--leaf">
+      <div class="au-bookmark-wrap" aria-hidden="true">
+        <div class="au-bookmark">
+          <img src="Ashland Logo.jpg" alt="" class="au-bookmark__logo">
+          <span class="au-bookmark__divider"></span>
+          <img src="Banner.jpg" alt="" class="au-bookmark__banner">
+        </div>
+      </div>
+      <div class="leaf-hero__inner">
+        <div class="leaf-hero__card">
+          <h1 class="leaf-hero__title">Eagle Tech<br>Research</h1>
+        </div>
+        <div class="leaf-hero__actions">
+          <a href="https://www.ashland.edu" target="_blank" rel="noopener noreferrer" class="leaf-btn leaf-btn--purple">Ashland on Tour</a>
+          <a href="sign-in.html" class="leaf-btn leaf-btn--white">Sign in</a>
         </div>
       </div>
     </section>
@@ -96,25 +91,21 @@
           <a href="research.html" class="btn btn--outline">All projects →</a>
         </div>
 
-        <div class="projects-grid">
+        <div class="projects-grid projects-grid--2col">
           <a href="vultus.html" class="project-card">
-            <div class="img-placeholder img-placeholder--card">
-              <svg class="img-placeholder__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
-                <circle cx="9" cy="9" r="2"></circle>
-                <path d="m21 15-5-5L5 21"></path>
-              </svg>
-              <span class="img-placeholder__label">Photo</span>
-            </div>
+            <img
+              src="Vultus.jpg"
+              alt="VULTUS project presentation at Ashland University"
+              class="cover-photo cover-photo--card"
+            >
             <div class="project-card__body">
-              <span class="stage-tag stage-tag--research"><span class="stage-tag__dot"></span>RESEARCH</span>
               <div class="project-card__heading">
                 <h3 class="project-card__title">VULTUS</h3>
                 <p class="project-card__tagline">AI-Powered Security</p>
               </div>
               <p class="project-card__desc">Short description of the project, what problem it tackles and why it matters.</p>
               <div class="project-card__footer">
-                <span class="project-card__lead">Lead: Full Name</span>
+                <span class="project-card__lead">Lead: Caleb</span>
                 <span class="project-card__link">View project →</span>
               </div>
             </div>
@@ -130,20 +121,19 @@
               <span class="img-placeholder__label">Photo</span>
             </div>
             <div class="project-card__body">
-              <span class="stage-tag stage-tag--development"><span class="stage-tag__dot"></span>DEVELOPMENT</span>
               <div class="project-card__heading">
                 <h3 class="project-card__title">Agri-Science</h3>
                 <p class="project-card__tagline">AI-Powered Farming</p>
               </div>
               <p class="project-card__desc">No Description. No Description. No Description. No Description.</p>
               <div class="project-card__footer">
-                <span class="project-card__lead">Lead: Full Name</span>
+                <span class="project-card__lead">Lead: Druhval</span>
                 <span class="project-card__link">View project →</span>
               </div>
             </div>
           </a>
 
-          <a href="project-template.html" class="project-card">
+          <a href="courseswiser.html" class="project-card">
             <div class="img-placeholder img-placeholder--card">
               <svg class="img-placeholder__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
@@ -153,14 +143,35 @@
               <span class="img-placeholder__label">Photo</span>
             </div>
             <div class="project-card__body">
-              <span class="stage-tag stage-tag--finished"><span class="stage-tag__dot"></span>FINISHED</span>
               <div class="project-card__heading">
-                <h3 class="project-card__title">Project Name</h3>
-                <p class="project-card__tagline">Project Type</p>
+                <h3 class="project-card__title">Courseswiser</h3>
+                <p class="project-card__tagline">Eagle Tech Research Project</p>
               </div>
               <p class="project-card__desc">No Description. No Description. No Description. No Description.</p>
               <div class="project-card__footer">
-                <span class="project-card__lead">Lead: Full Name</span>
+                <span class="project-card__lead">Lead: Aniket</span>
+                <span class="project-card__link">View project →</span>
+              </div>
+            </div>
+          </a>
+
+          <a href="lares.html" class="project-card">
+            <div class="img-placeholder img-placeholder--card">
+              <svg class="img-placeholder__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                <circle cx="9" cy="9" r="2"></circle>
+                <path d="m21 15-5-5L5 21"></path>
+              </svg>
+              <span class="img-placeholder__label">Photo</span>
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__heading">
+                <h3 class="project-card__title">Lares</h3>
+                <p class="project-card__tagline">Eagle Tech Research Project</p>
+              </div>
+              <p class="project-card__desc">No Description. No Description. No Description. No Description.</p>
+              <div class="project-card__footer">
+                <span class="project-card__lead">Lead: Elijah</span>
                 <span class="project-card__link">View project →</span>
               </div>
             </div>
@@ -208,11 +219,11 @@
     <div class="site-footer__inner">
       <div class="site-footer__top">
         <div class="site-footer__brand">
-          <a href="index.html" class="brand-logo">
-            <span class="brand-logo__mark">ET</span>
-            <span class="brand-logo__wordmark">
-              <span class="brand-logo__title">Eagle Tech Research</span>
-              <span class="brand-logo__sub">Ashland University</span>
+          <a href="index.html" class="brand-logo" aria-label="Eagle Tech Research Home">
+            <span class="brand-logo__bar" aria-hidden="true"></span>
+            <span class="brand-logo__lockup">
+              <span class="brand-logo__eagle">Eagle</span>
+              <span class="brand-logo__badge">Tech Research</span>
             </span>
           </a>
           <p class="site-footer__desc">
