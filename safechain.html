@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Courseswiser · Eagle Tech Research</title>
+  <title>Safechain · Eagle Tech Research</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cabin:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
@@ -72,25 +72,25 @@
       </div>
       <div class="container">
         <div class="page-header__inner page-header__inner--project">
-          <a href="research.html" class="breadcrumb">← &nbsp;ALL PROJECTS &nbsp;/&nbsp; COURSESWISER</a>
+          <a href="research.html" class="breadcrumb">← &nbsp;ALL PROJECTS &nbsp;/&nbsp; SAFECHAIN</a>
 
           <div class="title-block">
-            <h1 class="page-header__title page-header__title--xl">Courseswiser</h1>
-            <p class="project-tagline">Eagle Tech Research Project</p>
+            <h1 class="page-header__title page-header__title--xl">Safechain</h1>
+            <p class="project-tagline">Secure, Auditable Data Sharing on a Permissioned Blockchain</p>
           </div>
 
           <p class="page-header__desc page-header__desc--wide">
-            No Description. No Description. No Description. No Description. No Description. No Description. No Description. No Description. No Description. No Description. No Description. No Description.
+            A permissioned blockchain system built on Hyperledger Fabric for secure, auditable, access-controlled data sharing across organizations—pairing RBAC and ABAC chaincode policies with encrypted off-chain storage.
           </p>
 
           <div class="header-meta">
             <div class="header-meta__item">
               <span class="header-meta__label">PROJECT LEAD</span>
-              <span class="header-meta__value">Aniket</span>
+              <span class="header-meta__value">Keegan Arnold &amp; Javan Thompson</span>
             </div>
             <div class="header-meta__item">
               <span class="header-meta__label">TEAM</span>
-              <span class="header-meta__value">1 researcher</span>
+              <span class="header-meta__value">2 researchers</span>
             </div>
             <div class="header-meta__item">
               <span class="header-meta__label">STARTED</span>
@@ -124,19 +124,19 @@
           <div class="article-section">
             <span class="eyebrow eyebrow--sm">01 — OVERVIEW</span>
             <h2 class="article-section__heading">Overview</h2>
-            <p class="article-section__text">No Description. No Description. No Description. No Description. No Description. No Description. No Description. No Description.</p>
+            <p class="article-section__text">Safechain designs and implements a permissioned blockchain system using Hyperledger Fabric for secure, auditable, and access-controlled file sharing across organizations. Role-based (RBAC) and attribute-based (ABAC) access control is enforced directly in chaincode, while sensitive data stays encrypted off-chain with cryptographic hashes recorded on-chain for tamper-evident verification.</p>
           </div>
 
           <div class="article-section">
             <span class="eyebrow eyebrow--sm">02 — THE PROBLEM</span>
             <h2 class="article-section__heading">The problem</h2>
-            <p class="article-section__text">No Description. No Description. No Description. No Description. No Description. No Description. No Description. No Description.</p>
+            <p class="article-section__text">Organizations handling Personal Health Information (PHI), Personally Identifiable Information (PII), and financial records must share data with external partners while proving who accessed what. Traditional platforms rely on trusted third parties that introduce single points of failure, while public blockchains expose data and lack enterprise access control.</p>
           </div>
 
           <div class="article-section">
             <span class="eyebrow eyebrow--sm">03 — OUR APPROACH</span>
             <h2 class="article-section__heading">Our approach</h2>
-            <p class="article-section__text">No Description. No Description. No Description. No Description. No Description. No Description. No Description. No Description.</p>
+            <p class="article-section__text">The stack combines a Hyperledger Fabric permissioned network with a strict-mode TypeScript mono-repo spanning the Express API, React + Vite web dashboard, MySQL database, and AES-256-GCM encrypted off-chain storage. Every upload, request, approval, denial, and download is authorized via JWT, RBAC, and ABAC checks and logged on the immutable ledger.</p>
 
             <div class="figures-grid">
               <figure class="figure-item">
@@ -168,7 +168,7 @@
           <div class="article-section">
             <span class="eyebrow eyebrow--sm">04 — PROGRESS &amp; NEXT STEPS</span>
             <h2 class="article-section__heading">Progress &amp; next steps</h2>
-            <p class="article-section__text">No Description. No Description. No Description. No Description. No Description. No Description. No Description. No Description. No Description. No Description. No Description. No Description.</p>
+            <p class="article-section__text">The team achieved multi-organization file sharing with request, approval, and denial workflows, chaincode-enforced RBAC/ABAC, and immutable hashed audit logs in a local Docker multi-org setup. Future work focuses on scaling to larger networks, strengthening cryptographic storage procedures, moving beyond local Docker deployment, and automating compliance reporting.</p>
           </div>
         </article>
 
@@ -176,10 +176,17 @@
           <div class="sidebar-card">
             <span class="eyebrow eyebrow--muted">PROJECT TEAM</span>
             <div class="member-row">
-              <div class="member-avatar"><img src="members/member-1.jpg" alt="Aniket portrait"></div>
+              <div class="member-avatar"></div>
               <div class="member-info">
-                <span class="member-info__name">Aniket</span>
-                <span class="member-info__role">Project Lead</span>
+                <span class="member-info__name">Keegan Arnold</span>
+                <span class="member-info__role">Researcher</span>
+              </div>
+            </div>
+            <div class="member-row">
+              <div class="member-avatar"></div>
+              <div class="member-info">
+                <span class="member-info__name">Javan Thompson</span>
+                <span class="member-info__role">Researcher</span>
               </div>
             </div>
             <a href="team.html" class="text-link">View full team →</a>
@@ -188,14 +195,18 @@
           <div class="sidebar-card">
             <span class="eyebrow eyebrow--muted">TOOLS &amp; TECH</span>
             <div class="chips-list">
-              <span class="chip">Software</span>
-              <span class="chip">Web</span>
+              <span class="chip">Hyperledger Fabric</span>
+              <span class="chip">TypeScript</span>
+              <span class="chip">React</span>
+              <span class="chip">Express</span>
+              <span class="chip">MySQL</span>
+              <span class="chip">Docker</span>
             </div>
           </div>
 
           <div class="sidebar-card">
             <span class="eyebrow eyebrow--muted">RESOURCES</span>
-            <a href="#" class="resource-link">
+            <a href="OAS_Safechain_Poster_48x36.pdf" class="resource-link" target="_blank" rel="noopener">
               <span>Research poster (PDF)</span>
               <span class="resource-link__arrow">→</span>
             </a>
@@ -205,6 +216,26 @@
     </section>
 
     <section class="container">
+      <div class="poster-section">
+        <div class="poster-section__header">
+          <h2 class="article-section__heading">Research poster</h2>
+          <a href="OAS_Safechain_Poster_48x36.pdf" class="text-link" target="_blank" rel="noopener">Open full PDF →</a>
+        </div>
+        <div class="poster-frame">
+          <object
+            data="OAS_Safechain_Poster_48x36.pdf#view=Fit"
+            type="application/pdf"
+            class="poster-frame__embed"
+            aria-label="Safechain 48x36 research poster PDF"
+          >
+            <div class="poster-frame__fallback">
+              <p>Inline PDF preview is not supported in this browser.</p>
+              <a href="OAS_Safechain_Poster_48x36.pdf" class="btn btn--primary" target="_blank" rel="noopener">Open poster (PDF) →</a>
+            </div>
+          </object>
+        </div>
+      </div>
+
       <div class="project-gallery">
         <h2 class="article-section__heading">Project gallery</h2>
         <div class="project-gallery__grid">
@@ -260,7 +291,7 @@
               </div>
               <p class="project-card__desc">No Description. No Description. No Description. No Description.</p>
               <div class="project-card__footer">
-                <span class="project-card__lead">Lead: Caleb</span>
+                <span class="project-card__lead">Lead: Caleb Kaminski</span>
                 <span class="project-card__link">View project →</span>
               </div>
             </div>
@@ -282,7 +313,7 @@
               </div>
               <p class="project-card__desc">No Description. No Description. No Description. No Description.</p>
               <div class="project-card__footer">
-                <span class="project-card__lead">Lead: Druhval</span>
+                <span class="project-card__lead">Lead: Dhruval Anandkar</span>
                 <span class="project-card__link">View project →</span>
               </div>
             </div>
@@ -304,7 +335,7 @@
               </div>
               <p class="project-card__desc">No Description. No Description. No Description. No Description.</p>
               <div class="project-card__footer">
-                <span class="project-card__lead">Lead: Elijah</span>
+                <span class="project-card__lead">Lead: Elijah Beera</span>
                 <span class="project-card__link">View project →</span>
               </div>
             </div>

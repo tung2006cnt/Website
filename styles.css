@@ -1372,6 +1372,49 @@ a.breadcrumb:hover {
   color: var(--purple-600);
 }
 
+/* Research Poster Preview */
+.poster-section {
+  padding-bottom: 64px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.poster-section__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.poster-frame {
+  background-color: var(--neutral-0);
+  border: 1px solid var(--neutral-200);
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+}
+
+.poster-frame__embed {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  min-height: 520px;
+  border: 0;
+  background-color: var(--neutral-100);
+}
+
+.poster-frame__fallback {
+  padding: 40px 24px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  color: var(--neutral-700);
+}
+
 /* Project Gallery Section */
 .project-gallery {
   padding-bottom: 80px;
@@ -2366,6 +2409,10 @@ a.breadcrumb:hover {
 
   .pitch-card {
     min-height: 240px;
+  }
+
+  .poster-frame__embed {
+    min-height: 280px;
   }
 }
 
