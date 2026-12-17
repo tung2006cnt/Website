@@ -7,7 +7,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cabin:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
 
@@ -65,9 +65,9 @@
     <section class="page-header page-header--compact">
       <div class="au-bookmark-wrap" aria-hidden="true">
         <div class="au-bookmark">
-          <img src="Ashland Logo.jpg" alt="" class="au-bookmark__logo">
+          <img src="assets/branding/ashland-logo.jpg" alt="" class="au-bookmark__logo">
           <span class="au-bookmark__divider"></span>
-          <img src="Banner.jpg" alt="" class="au-bookmark__banner">
+          <img src="assets/branding/banner.jpg" alt="" class="au-bookmark__banner">
         </div>
       </div>
       <div class="container">
@@ -207,30 +207,76 @@
     <section class="container">
       <div class="project-gallery">
         <h2 class="article-section__heading">Project gallery</h2>
-        <div class="project-gallery__grid">
-          <div class="img-placeholder img-placeholder--gallery">
-            <svg class="img-placeholder__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
-              <circle cx="9" cy="9" r="2"></circle>
-              <path d="m21 15-5-5L5 21"></path>
-            </svg>
-            <span class="img-placeholder__label">Photo</span>
+        <div class="image-slider" data-slider>
+          <div class="image-slider__viewport">
+            <button type="button" class="image-slider__arrow image-slider__arrow--prev" aria-label="Previous photos">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="15 18 9 12 15 6"></polyline>
+              </svg>
+            </button>
+
+            <div class="image-slider__track">
+              <figure class="image-slider__card">
+                <div class="img-placeholder">
+                  <svg class="img-placeholder__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                    <circle cx="9" cy="9" r="2"></circle>
+                    <path d="m21 15-5-5L5 21"></path>
+                  </svg>
+                </div>
+                <figcaption class="image-slider__pill">Photo 1</figcaption>
+              </figure>
+              <figure class="image-slider__card">
+                <div class="img-placeholder">
+                  <svg class="img-placeholder__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                    <circle cx="9" cy="9" r="2"></circle>
+                    <path d="m21 15-5-5L5 21"></path>
+                  </svg>
+                </div>
+                <figcaption class="image-slider__pill">Photo 2</figcaption>
+              </figure>
+              <figure class="image-slider__card">
+                <div class="img-placeholder">
+                  <svg class="img-placeholder__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                    <circle cx="9" cy="9" r="2"></circle>
+                    <path d="m21 15-5-5L5 21"></path>
+                  </svg>
+                </div>
+                <figcaption class="image-slider__pill">Photo 3</figcaption>
+              </figure>
+              <figure class="image-slider__card">
+                <div class="img-placeholder">
+                  <svg class="img-placeholder__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                    <circle cx="9" cy="9" r="2"></circle>
+                    <path d="m21 15-5-5L5 21"></path>
+                  </svg>
+                </div>
+                <figcaption class="image-slider__pill">Photo 4</figcaption>
+              </figure>
+              <figure class="image-slider__card">
+                <div class="img-placeholder">
+                  <svg class="img-placeholder__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                    <circle cx="9" cy="9" r="2"></circle>
+                    <path d="m21 15-5-5L5 21"></path>
+                  </svg>
+                </div>
+                <figcaption class="image-slider__pill">Photo 5</figcaption>
+              </figure>
+            </div>
+
+            <button type="button" class="image-slider__arrow image-slider__arrow--next" aria-label="Next photos">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="9 18 15 12 9 6"></polyline>
+              </svg>
+            </button>
           </div>
-          <div class="img-placeholder img-placeholder--gallery">
-            <svg class="img-placeholder__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
-              <circle cx="9" cy="9" r="2"></circle>
-              <path d="m21 15-5-5L5 21"></path>
-            </svg>
-            <span class="img-placeholder__label">Photo</span>
-          </div>
-          <div class="img-placeholder img-placeholder--gallery">
-            <svg class="img-placeholder__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
-              <circle cx="9" cy="9" r="2"></circle>
-              <path d="m21 15-5-5L5 21"></path>
-            </svg>
-            <span class="img-placeholder__label">Photo</span>
+
+          <div class="image-slider__scrollbar" aria-hidden="true">
+            <div class="image-slider__thumb"></div>
           </div>
         </div>
       </div>
@@ -249,7 +295,7 @@
         <div class="projects-grid">
           <a href="vultus.html" class="project-card">
             <img
-              src="Vultus.jpg"
+              src="assets/projects/vultus.jpg"
               alt="VULTUS project presentation at Ashland University"
               class="cover-photo cover-photo--card"
             >
@@ -372,5 +418,6 @@
     </div>
   </footer>
 
+  <script src="js/slider.js"></script>
 </body>
 </html>
